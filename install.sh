@@ -52,7 +52,7 @@ DMI_VENDOR_FILE="/sys/class/dmi/id/sys_vendor"
 # 安全加固配置（Dirty Frag 风险面收敛）
 SECURITY_MODPROBE_CONF="/etc/modprobe.d/99-joeyblog-security.conf"
 # GitHub 国内加速配置（支持通过环境变量 GH_PROXY 自定义加速前缀）
-GH_PROXY_DEFAULT="https://gh-proxy.com/"
+GH_PROXY_DEFAULT="https://hub.ilatency.com/"
 GH_PROXY="${GH_PROXY:-$GH_PROXY_DEFAULT}"
 [[ "$GH_PROXY" != */ ]] && GH_PROXY="${GH_PROXY}/"
 
@@ -69,7 +69,6 @@ GH_API_PROXIES=(
 # 支持 Release 附件 (.deb) 与 Raw 文件下载的多节点自动回退列表
 GH_DOWNLOAD_PROXIES=(
     "$GH_PROXY"
-    "https://gh-proxy.com/"
     "https://hub.ilatency.com/"
     "https://edgeone.gh-proxy.org/"
     "https://cdn.gh-proxy.org/"
