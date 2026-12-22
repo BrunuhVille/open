@@ -70,7 +70,7 @@ GH_API_PROXIES=(
 GH_DOWNLOAD_PROXIES=(
     "$GH_PROXY"
     "https://gh-proxy.com/"
-    "https://ghfast.top/"
+    "https://hub.ilatency.com/"
     "https://edgeone.gh-proxy.org/"
     "https://cdn.gh-proxy.org/"
     "https://hk.gh-proxy.org/"
@@ -171,7 +171,7 @@ export BBRV3_SKIP_QUICK_COMMAND=1
 if [[ -f "$local_script_store" ]]; then
     exec bash "$local_script_store"
 fi
-exec bash <((curl -fsSL "$INSTALL_SCRIPT_URL" || curl -fsSL "https://ghfast.top/$INSTALL_SCRIPT_RAW_URL" || curl -fsSL "https://edgeone.gh-proxy.org/$INSTALL_SCRIPT_RAW_URL") | sed -e 's|https://raw.githubusercontent.com/|${GH_PROXY}https://raw.githubusercontent.com/|g' -e 's|https://api.github.com/|${GH_PROXY}https://api.github.com/|g' -e 's|\.browser_download_url|("${GH_PROXY}" + .browser_download_url)|g')
+exec bash <((curl -fsSL "$INSTALL_SCRIPT_URL" || curl -fsSL "https://hub.ilatency.com/$INSTALL_SCRIPT_RAW_URL" || curl -fsSL "https://edgeone.gh-proxy.org/$INSTALL_SCRIPT_RAW_URL") | sed -e 's|https://raw.githubusercontent.com/|${GH_PROXY}https://raw.githubusercontent.com/|g' -e 's|https://api.github.com/|${GH_PROXY}https://api.github.com/|g' -e 's|\.browser_download_url|("${GH_PROXY}" + .browser_download_url)|g')
 EOF
     then
         sudo chmod 755 "$QUICK_COMMAND_PATH"
