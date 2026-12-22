@@ -261,7 +261,7 @@ TCPX_MIRROR_POOL=(
 	"https://wget.la/"
 	"https://ghproxy.net/"
 	"https://fastgit.cc/"
-	"https://ghfast.top/"
+	"https://hub.ilatency.com/"
 )
 
 # 经过实测验证支持 api.github.com 代理的加速镜像池
