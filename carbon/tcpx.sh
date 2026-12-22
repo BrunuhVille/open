@@ -363,7 +363,7 @@ DEFAULT_GITHUB_MIRRORS=(
 	"https://gh-proxy.com/"
 	"https://cdn.gh-proxy.org/"
 	"https://gh-proxy.org/"
-	"https://ghfast.top/"
+	"https://hub.ilatency.com/"
 	"https://ghproxy.net/"
 	"https://wget.la/"
 	"https://fastgit.cc/"
